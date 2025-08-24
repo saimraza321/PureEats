@@ -1,0 +1,8 @@
+GET http://127.0.0.1:8000/api/cart/5
+# Content-Type: application/json
+# Accept: application/json
+
+# {
+#   "email": "saim@gmail.com",
+#   "password": "12345678"
+# }
